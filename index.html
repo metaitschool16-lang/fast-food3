@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Burger House — mazali burgerlar, pizza va tezkor yetkazib berish.">
+  <title>Burger House — Fast Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">🚀 Toshkent bo‘ylab tezkor yetkazib berish <span>•</span> 30–45 daqiqa</div>
+  <header class="header">
+    <a class="logo" href="#"><span class="logo-mark">B</span><span>BURGER<span class="accent">HOUSE</span><small>FAST FOOD • GOOD MOOD</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish">☰</button>
+    <nav id="nav">
+      <a href="#home">Bosh sahifa</a><a href="#menu">Menyu</a><a href="#about">Biz haqimizda</a><a href="#contact">Aloqa</a>
+    </nav>
+    <button class="cart-button" id="openCart">🛒 Savat <b id="cartCount">0</b></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> HAR BIR LUQMA — LAZZAT</div>
+        <h1>Ochlikka qarshi<br><em>eng mazali</em> yechim!</h1>
+        <p>Yangi tayyorlangan burgerlar, qarsildoq fri va sevimli ichimliklaringiz — barchasi bir joyda.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#menu">Menyuni ko‘rish <span>↗</span></a><div class="rating"><strong>★ 4.9/5</strong><small>2 000+ mamnun mijoz</small></div></div>
+        <div class="hero-perks"><span>✓ Halol mahsulotlar</span><span>✓ Har kuni yangi</span><span>✓ Tez yetkazish</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-circle"></div>
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=88" alt="Mazali cheeseburger">
+        <div class="floating-tag"><b>15%</b><span>birinchi buyurtmaga<br>chegirma</span></div>
+        <div class="hero-sticker">FRESH<br>& TASTY</div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span class="benefit-icon">🍔</span><p><b>Yangi mahsulot</b><small>Har kuni saralangan</small></p></div>
+      <div><span class="benefit-icon">⚡</span><p><b>Tez yetkazish</b><small>30–45 daqiqada</small></p></div>
+      <div><span class="benefit-icon">🥬</span><p><b>Sifatli masalliqlar</b><small>Tabiiy va mazali</small></p></div>
+      <div><span class="benefit-icon">💳</span><p><b>Qulay to‘lov</b><small>Naqd yoki karta</small></p></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading"><div><div class="eyebrow"><span></span> BIZNING MENYU</div><h2>Sevimli ta’mlaringiz</h2></div><p>Kayfiyatingizga mos ta’mni tanlang.<br>Har biri mehr bilan tayyorlanadi.</p></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">Barchasi</button>
+        <button class="filter" data-filter="burger">🍔 Burgerlar</button>
+        <button class="filter" data-filter="pizza">🍕 Pizza</button>
+        <button class="filter" data-filter="snack">🍟 Snacklar</button>
+        <button class="filter" data-filter="drink">🥤 Ichimliklar</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="promo" id="about">
+      <div class="promo-image"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1000&q=85" alt="Burger va fri"></div>
+      <div class="promo-copy"><div class="eyebrow"><span></span> BIZNING VA’DAMIZ</div><h2>Oddiy taom emas.<br><em>Haqiqiy zavq!</em></h2><p>Biz har bir buyurtmaga alohida e’tibor beramiz. Sifatli masalliqlar, o‘ziga xos retseptlar va doimo iliq xizmat — Burger House tanlovi.</p><a href="#menu" class="primary-btn">Hozir buyurtma berish <span>↗</span></a></div>
+    </section>
+
+    <section class="reviews">
+      <div class="eyebrow"><span></span> MIJOZLAR FIKRI</div><h2>Bizni tanlaganlar aytadi</h2>
+      <div class="review-grid"><article><div class="stars">★★★★★</div><p>“Burgerlari juda mazali, noni yumshoq, go‘shti shirali. Yetkazib berish ham tez bo‘ldi!”</p><b>— Azizbek</b></article><article><div class="stars">★★★★★</div><p>“Oilaviy buyurtma berdik, hammasi issiq va chiroyli qadoqda keldi. Yana buyurtma qilamiz.”</p><b>— Madina</b></article><article><div class="stars">★★★★★</div><p>“Menyuda tanlov ko‘p, narxlari ham yaxshi. Ayniqsa fri va cheeseburger yoqdi.”</p><b>— Sardor</b></article></div>
+    </section>
+  </main>
+
+  <footer id="contact"><div class="footer-main"><a class="logo" href="#"><span class="logo-mark">B</span><span>BURGER<span class="accent">HOUSE</span><small>FAST FOOD • GOOD MOOD</small></span></a><p>Har luqmada baxt bor. Mazali lahzalarni biz bilan baham ko‘ring!</p><div class="socials"><a href="#">Instagram</a><a href="#">Telegram</a></div></div><div class="footer-bottom"><span>© 2026 Burger House. Barcha huquqlar himoyalangan.</span><span>Har kuni: 10:00 — 23:00</span></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Savat">
+    <div class="drawer-head"><h3>Sizning savatingiz</h3><button id="closeCart" aria-label="Yopish">✕</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart">🛍️<b>Savatingiz hozircha bo‘sh</b><span>Menyudan yoqtirgan taomingizni tanlang.</span></div></div>
+    <div class="cart-total"><div><span>Jami:</span><b id="cartTotal">0 so‘m</b></div><button class="primary-btn checkout-btn" id="checkoutBtn">Buyurtma berish <span>↗</span></button></div>
+  </aside>
+
+  <div class="modal" id="checkoutModal">
+    <div class="modal-card"><button class="modal-close" id="closeModal">✕</button><div class="eyebrow"><span></span> BUYURTMA</div><h3>Yetkazib berish ma’lumotlari</h3><form id="orderForm"><label>Ismingiz<input required name="name" placeholder="Ismingiz"></label><label>Telefon raqamingiz<input required name="phone" type="tel" placeholder="+998 90 123 45 67"></label><label>Manzil<input required name="address" placeholder="Ko‘cha, uy, mo‘ljal"></label><label>Izoh (ixtiyoriy)<textarea name="note" placeholder="Buyurtma bo‘yicha izoh"></textarea></label><button class="primary-btn" type="submit">Buyurtmani tasdiqlash <span>↗</span></button></form><p class="form-note">Demo sayt: buyurtma ma’lumotlari serverga yuborilmaydi.</p></div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
